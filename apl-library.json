@@ -1,0 +1,20 @@
+{
+  "name": "a38",
+  "package": "a38",
+  "version": "1.0.0",
+  "title": "مكتبة a38 للغة APL",
+  "description": "مكتبة a38 للغة APL. كلمات عربية للغة APL تلف حزمة a38.",
+  "entry": "a38_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "a38"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "a38"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-a38"
+}
